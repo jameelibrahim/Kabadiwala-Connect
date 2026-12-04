@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Sign in · Kabadiwala Connect</title>
+    <link rel="stylesheet" href="css/portal.css">
+    <script src="js/shared.js" defer></script>
+    <script src="js/app.js" defer></script>
+</head>
+<body data-page="login">
+    <main class="login-wrap">
+        <section class="panel">
+            <div class="brand login-brand">
+                <span>♻ Kabadiwala Connect</span>
+            </div>
+            <p class="eyebrow">College project demonstration</p>
+            <h1>Sign in to continue</h1>
+            <p class="muted">Choose the Kabadiwala dashboard or a Recycler company account.</p>
+            <div id="loginNotice" class="notice hidden" role="status"></div>
+            <form id="loginForm">
+                <div class="grid">
+                    <div class="field">
+                        <label for="username">Username</label>
+                        <input id="username" name="username" autocomplete="username" required>
+                    </div>
+                    <div class="field">
+                        <label for="password">Password</label>
+                        <input id="password" name="password" type="password" autocomplete="current-password" required>
+                    </div>
+                </div>
+                <p id="loginError" class="form-message" role="alert"></p>
+                <div class="actions">
+                    <button class="btn" type="submit">Log in</button>
+                </div>
+            </form>
+        </section>
+        <section class="panel demo-accounts">
+            <h2>Demonstration accounts</h2>
+            <p class="notice">These sample credentials are for the college demo only. They are not secure production accounts.</p>
+            <ul>
+                <li><b>Kabadiwala</b> · <code>kabadiwala01</code> / <code>123456</code></li>
+                <li><b>GreenCycle Recycling</b> · <code>greencycle</code> / <code>123456</code></li>
+                <li><b>EcoScrap Solutions</b> · <code>ecoscrap</code> / <code>123456</code></li>
+                <li><b>Metro Recyclers</b> · <code>metrorecyclers</code> / <code>123456</code></li>
+            </ul>
+        </section>
+        <p class="footer-note">You can open this page directly in your browser. Live Server is optional.</p>
+    </main>
+    <script>
+        (() => {
+            const accounts = {
+                kabadiwala01: {
+                    password: '123456',
+                    session: { role: 'collector', collectorId: 'COL-001', name: 'Kabadiwala Demonstration Account', username: 'kabadiwala01' },
+                    page: 'kabadiwala_module1.html'
+                },
+                greencycle: {
+                    password: '123456',
+                    session: { role: 'recycler', recyclerId: 'GREEN-01', name: 'GreenCycle Recycling', username: 'greencycle' },
+                    page: 'recycler_module.html'
+                },
+                ecoscrap: {
+                    password: '123456',
+                    session: { role: 'recycler', recyclerId: 'ECO-01', name: 'EcoScrap Solutions', username: 'ecoscrap' },
+                    page: 'recycler_module.html'
+                },
+                metrorecyclers: {
+                    password: '123456',
+                    session: { role: 'recycler', recyclerId: 'METRO-01', name: 'Metro Recyclers', username: 'metrorecyclers' },
+                    page: 'recycler_module.html'
+                }
+            };
+            document.getElementById('loginForm').addEventListener('submit', (event) => {
+                event.preventDefault();
+                event.stopImmediatePropagation();
+                const username = document.getElementById('username').value.trim().toLowerCase();
+                const account = accounts[username];
+                if (!account || account.password !== document.getElementById('password').value) {
+                    document.getElementById('loginError').textContent = 'Incorrect username or password. Please check the demo account list.';
+                    return;
+                }
+                try {
+                    localStorage.setItem('kabadiwala-connect-session-v1', JSON.stringify(account.session));
+                    location.href = account.page;
+                } catch {
+                    document.getElementById('loginError').textContent = 'Your browser blocked local storage for this file. Enable site storage, then reopen index.html.';
+                }
+            }, true);
+        })();
+    </script>
+</body>
+</html>
+
+
+

@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Lot, payment & history · Kabadiwala Connect</title>
+    <link rel="stylesheet" href="css/portal.css">
+    <script src="js/shared.js" defer></script>
+    <script src="js/app.js" defer></script>
+</head>
+<body data-page="kabadiwala-module3">
+    <header class="topbar">
+        <a class="brand" href="index.html">♻ Kabadiwala<span> Connect</span></a>
+        <nav>
+            <a href="kabadiwala_module1.html">Material & Price Estimation</a>
+            <a href="kabadiwala_module2.html">Recycler & Request Management</a>
+            <a class="active" href="kabadiwala_module3.html">Lot, Payment & History</a>
+        </nav>
+        <div class="top-actions">
+            <span id="signedInAs"></span>
+            <button class="btn small secondary" data-logout>Logout</button>
+        </div>
+    </header>
+    <main class="container">
+        <div class="page-title">
+            <span class="eyebrow">KABADIWALA · LOT, PAYMENT & HISTORY</span>
+            <h1>Lot, Payment & History</h1>
+            <p>Keep traceability, UPI details and request history together under each Lot ID.</p>
+            <p id="pageMessage" class="form-message" role="status"></p>
+        </div>
+        <section class="panel">
+            <h2>Lot and traceability</h2>
+            <div class="field">
+                <label for="lotSelect">Select Lot ID</label>
+                <select id="lotSelect"></select>
+            </div>
+            <div id="lotDetails" class="section-gap"></div>
+        </section>
+        <section class="panel">
+            <h2>My UPI payment details</h2>
+            <p class="muted">Your selected Recycler can view these details after accepting a request. This does not verify or trigger payment.</p>
+            <form id="upiForm">
+                <div class="grid">
+                    <div class="field">
+                        <label for="upiId">UPI ID</label>
+                        <input id="upiId" placeholder="example@upi">
+                    </div>
+                    <div class="field">
+                        <label for="upiMobile">Optional UPI-linked mobile number</label>
+                        <input id="upiMobile" type="tel" inputmode="numeric" pattern="[0-9+() -]{7,20}" placeholder="Optional">
+                    </div>
+                </div>
+                <div class="actions">
+                    <button class="btn" type="submit">Save UPI details</button>
+                </div>
+                <p id="upiMessage" class="help" role="status"></p>
+            </form>
+        </section>
+        <section class="panel">
+            <div class="actions" style="justify-content:space-between;align-items:center">
+                <div>
+                    <h2>History (loaded from transactions.json)</h2>
+                    <p class="muted">Records are filtered to your collector ID. Paid and pending amounts are shown separately.</p>
+                </div>
+                <div class="actions">
+                    <button class="btn secondary" id="exportJson" type="button">Export JSON</button>
+                    <label class="btn secondary" for="importJson">Import JSON</label>
+                    <input id="importJson" type="file" accept="application/json,.json" hidden>
+                </div>
+            </div>
+            <div id="historyTotals" class="cards"></div>
+            <div class="table-wrap section-gap">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Lot ID</th>
+                            <th>Material</th>
+                            <th>Weight</th>
+                            <th>Recycler</th>
+                            <th>Requested</th>
+                            <th>Accepted</th>
+                            <th>Collection location</th>
+                            <th>Request status</th>
+                            <th>Handover</th>
+                            <th>Payment</th>
+                            <th>Transaction date</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody id="historyRows"></tbody>
+                </table>
+            </div>
+            <p id="importMessage" class="help" role="status"></p>
+        </section>
+        <section class="panel safety">
+            <h2>Safety reminder</h2>
+            <p>Do not burn cables, use acid leaching, or dismantle batteries without proper training and equipment.</p>
+        </section>
+        <dialog id="historyDialog" class="history-dialog">
+            <div class="dialog-header">
+                <h2>Transaction details</h2>
+                <button id="closeHistoryDialog" class="btn small secondary" type="button">Close</button>
+            </div>
+            <div id="historyDialogContent"></div>
+        </dialog>
+    </main>
+    <footer class="footer">Payment status is manually simulated; no payment gateway or automatic UPI verification is connected.</footer>
+</body>
+</html>
+

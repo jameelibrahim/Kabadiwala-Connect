@@ -1,0 +1,11 @@
+{
+  "currency": "INR",
+  "ratesPerKg": { "PCB": 600, "Cable": 450, "Aluminium": 150, "Battery": 100 },
+  "history": {
+    "PCB": [{ "date": "2026-09-01", "rate": 570 }, { "date": "2026-10-01", "rate": 585 }, { "date": "2026-11-01", "rate": 600 }],
+    "Cable": [{ "date": "2026-09-01", "rate": 430 }, { "date": "2026-10-01", "rate": 440 }, { "date": "2026-11-01", "rate": 450 }],
+    "Aluminium": [{ "date": "2026-09-01", "rate": 140 }, { "date": "2026-10-01", "rate": 145 }, { "date": "2026-11-01", "rate": 150 }],
+    "Battery": [{ "date": "2026-09-01", "rate": 90 }, { "date": "2026-10-01", "rate": 95 }, { "date": "2026-11-01", "rate": 100 }]
+  },
+  "notice": "Illustrative sample prices. These are not live market rates."
+}

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Recycler requests · Kabadiwala Connect</title>
+    <link rel="stylesheet" href="css/portal.css">
+    <script src="js/shared.js" defer></script>
+    <script src="js/app.js" defer></script>
+</head>
+<body data-page="recycler">
+    <header class="topbar">
+        <a class="brand" href="index.html">♻ Kabadiwala<span> Connect</span></a>
+        <nav>
+            <a class="active" href="recycler_module.html">Recycler Request Management</a>
+        </nav>
+        <div class="top-actions">
+            <strong id="recyclerCompanyName"></strong>
+            <button class="btn small secondary" data-logout>Logout</button>
+        </div>
+    </header>
+    <main class="container">
+        <div class="page-title">
+            <span class="eyebrow">RECYCLER DASHBOARD</span>
+            <h1>Request Management</h1>
+            <p>Only requests assigned to your logged-in company are shown.</p>
+            <p id="pageMessage" class="form-message" role="status"></p>
+        </div>
+        <div id="companyInfo" class="notice"></div>
+        <section class="panel">
+            <h2>Incoming collection requests</h2>
+            <div id="incomingRequests"></div>
+        </section>
+        <div class="notice">Payment status is manual. Use your preferred UPI application separately, then return and update the status here. No automatic payment verification is connected.</div>
+    </main>
+    <footer class="footer">
+        One shared browser demonstration · Recycler company:
+        <span id="footerCompany"></span>
+    </footer>
+</body>
+</html>
+
+

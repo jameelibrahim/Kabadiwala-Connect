@@ -1,0 +1,5 @@
+[
+  { "lotId": "KC-DEMO-1001", "latitude": 18.5204, "longitude": 73.8567, "collectionAt": "2026-11-05T10:15:00+05:30", "handoverAt": "2026-11-06T11:00:00+05:30", "handoverStatus": "Handover Confirmed" },
+  { "lotId": "KC-DEMO-1002", "latitude": 21.1458, "longitude": 79.0882, "collectionAt": "2026-11-12T09:30:00+05:30", "handoverAt": "", "handoverStatus": "Handover Pending" },
+  { "lotId": "KC-DEMO-1003", "latitude": 19.076, "longitude": 72.8777, "collectionAt": "2026-11-18T13:45:00+05:30", "handoverAt": "", "handoverStatus": "Handover Pending" }
+]

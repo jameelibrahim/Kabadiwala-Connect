@@ -1,0 +1,6 @@
+[
+  { "id": "pcb", "name": "PCB", "classification": "Electronic circuit boards" },
+  { "id": "cable", "name": "Cable", "classification": "Insulated wires and cables" },
+  { "id": "aluminium", "name": "Aluminium", "classification": "Non-ferrous metal" },
+  { "id": "battery", "name": "Battery", "classification": "Energy storage item" }
+]

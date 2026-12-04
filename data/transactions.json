@@ -1,0 +1,34 @@
+[
+  {
+    "lotId": "KC-DEMO-1001", "collectorId": "COL-001", "collectorName": "Kabadiwala Demonstration Account", "recyclerId": "GREEN-01", "recyclerCompany": "GreenCycle Recycling",
+    "material": "Cable", "weight": 3, "photoReference": "", "photoData": "", "requestedPrice": 1350, "acceptedPrice": 1200,
+    "requestStatus": "Accepted", "handoverStatus": "Handover Confirmed", "paymentStatus": "Paid", "transactionStatus": "Completed",
+    "latitude": 18.5204, "longitude": 73.8567, "submittedAt": "2026-11-05T10:15:00+05:30", "collectionAt": "2026-11-05T10:15:00+05:30",
+    "handoverAt": "2026-11-06T11:00:00+05:30", "paymentAt": "2026-11-06T11:20:00+05:30", "upiId": "kabadiwala@upi", "upiMobile": "",
+    "requestHistory": [
+      { "status": "Submitted", "price": 1350, "at": "2026-11-05T10:15:00+05:30", "note": "Initial request" },
+      { "status": "Accepted", "price": 1200, "at": "2026-11-05T15:10:00+05:30", "note": "Accepted price" },
+      { "status": "Handover Confirmed", "price": 1200, "at": "2026-11-06T11:00:00+05:30", "note": "Sample handover" },
+      { "status": "Paid", "price": 1200, "at": "2026-11-06T11:20:00+05:30", "note": "Manually marked in demonstration" }
+    ]
+  },
+  {
+    "lotId": "KC-DEMO-1002", "collectorId": "COL-001", "collectorName": "Kabadiwala Demonstration Account", "recyclerId": "ECO-01", "recyclerCompany": "EcoScrap Solutions",
+    "material": "PCB", "weight": 2.5, "photoReference": "", "photoData": "", "requestedPrice": 1800, "acceptedPrice": null,
+    "requestStatus": "Declined", "handoverStatus": "Handover Pending", "paymentStatus": "Not Paid", "transactionStatus": "Open",
+    "latitude": 21.1458, "longitude": 79.0882, "submittedAt": "2026-11-12T09:30:00+05:30", "collectionAt": "2026-11-12T09:30:00+05:30",
+    "handoverAt": "", "paymentAt": "", "upiId": "", "upiMobile": "",
+    "requestHistory": [
+      { "status": "Submitted", "price": 1800, "at": "2026-11-12T09:30:00+05:30", "note": "Initial request" },
+      { "status": "Declined", "price": 1800, "at": "2026-11-12T10:20:00+05:30", "note": "Sample declined; price can be revised" }
+    ]
+  },
+  {
+    "lotId": "KC-DEMO-1003", "collectorId": "COL-001", "collectorName": "Kabadiwala Demonstration Account", "recyclerId": "METRO-01", "recyclerCompany": "Metro Recyclers",
+    "material": "Battery", "weight": 4, "photoReference": "", "photoData": "", "requestedPrice": 400, "acceptedPrice": null,
+    "requestStatus": "Submitted", "handoverStatus": "Handover Pending", "paymentStatus": "Not Paid", "transactionStatus": "Open",
+    "latitude": 19.076, "longitude": 72.8777, "submittedAt": "2026-11-18T13:45:00+05:30", "collectionAt": "2026-11-18T13:45:00+05:30",
+    "handoverAt": "", "paymentAt": "", "upiId": "", "upiMobile": "",
+    "requestHistory": [{ "status": "Submitted", "price": 400, "at": "2026-11-18T13:45:00+05:30", "note": "Initial request" }]
+  }
+]
